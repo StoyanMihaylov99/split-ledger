@@ -2,7 +2,7 @@
 
 A REST API for splitting any shared expense fairly: everyone pays for what they actually had or used, instead of dividing the total evenly.
 
-> **Status:** early development. The project skeleton is in place; the features in the [roadmap](ROADMAP.md) are planned.
+> **Status:** early development.
 
 ## The idea
 
